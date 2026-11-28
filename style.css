@@ -1,0 +1,339 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    direction: rtl;
+}
+:root{
+    --primary: #F7FAFF;
+    --secendary: #2563EA;
+    --secendary-two: #E59A20;
+    --secendary-three: #0F172C;
+    --accent: #D5535A;
+    --text-dark: #191C24;
+    --text-light: #d7f0f4;
+    --border: 3px solid var(--accent);
+    --shadow: 0px 0px 15px 5px rgba(191, 188, 188, 0.286);
+}
+@font-face {
+  font-family: 'pragraph-font';
+  src: url(../assets/TeshrinAR+LT-Bold.otf);
+}
+
+@font-face {
+  font-family: 'header-font';
+  src: url(../assets/Digi\ Lalezar\ Plus.ttf);
+}
+
+h1,h2,h3,h4,h5,h6,a,div,span{
+  font-family: 'header-font';
+}
+p{
+  font-family: 'pragraph-font';
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--primary);
+}
+nav{
+    background-color: white;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 100px;
+    box-shadow: var(--shadow);
+
+}
+nav a{
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+.logo{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 10px;
+}
+.h11{
+    color: var(--secendary-two);
+}
+.h12{
+    color: #2563EA;
+}
+.logo h1{
+    font-size: 26px;
+    padding-top: 9px;
+    font-weight:900;
+}
+.logo img{
+    scale:1.2 ;
+}
+.menu{
+    width: 28%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.basket img{
+    scale:1.1;
+}
+.basket{
+    position: relative;
+}
+.num{
+    color: var(--text-light);
+    font-size: 14px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #D5535A;
+    border-radius: 99px;
+    padding: 1px 6px;
+    position: absolute;
+    z-index: 99;
+    bottom: 18px;
+    right: 25px;
+}
+header{
+    width: 100%;
+    height: 340px;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content:space-between;
+    padding:100px 80px 50px 80px
+}
+.blueshop{
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    background-color: var(--secendary);
+    padding: 90px 70px;
+    border-radius: 15px;
+}
+.righthead{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap:15px;
+    position: relative;
+}
+.btns a{
+    text-decoration: none;
+    border-radius: 50px;
+    padding: 8px 20px;
+    border: 1px solid var(--secendary);
+    box-shadow: var(--shadow);
+    font-size: 17px;
+}
+.btns{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.btns .rightbtn{
+    background-color: var(--secendary);
+    color: var(--primary);
+}
+.btns .leftbtn{
+    background-color: var(--primary);
+    color: var(--secendary);
+}
+header p{
+    font-size: 16px;
+    opacity: 0.7;
+}
+header h2{
+    font-size: 36px;
+    font-weight: 900;
+}
+.forosh{
+    color: var(--secendary);
+}
+.topsub{
+    color: var(--secendary);
+    font-size: 14px;
+    font-weight: 500;
+    background-color: var(--text-light);
+    padding: 3px 10px;
+    border-radius: 50px;
+}
+.lefthead{
+    padding-left: 190px;
+}
+.redcircle{
+    width: 200px;
+    height:200px;
+    background-color:#dd596011;
+    border-radius: 999px;
+    position: absolute;
+    left:100px;
+    top: 70px;
+    z-index: -5;
+}
+.bluecircle{
+    width: 100px;
+    height:100px;
+    background-color:#2563ea25;
+    border-radius: 999px;
+    position: absolute;
+    left:550px;
+    top: 230px;
+    z-index: -5;
+}
+.p2{
+    opacity: 0.5;
+    font-size: 13px;
+}
+.conditions{
+    width: 100%;
+    padding: 40px 150px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: var(--shadow);
+}
+.condition{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.conditionp{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 6px;
+}
+.condition img{
+    scale: 1.4;
+}
+.productstitles{
+    width:100%;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.porforosh{
+    color: var(--secendary-two);
+}
+.productstitle{
+    color: var(--text-dark);
+    font-size: 32px;
+}
+.productstitlep{
+    opacity: 0.6;
+}
+.menuholder{
+    display: grid;
+    grid-template-columns: repeat(6 , 1fr) ;
+    padding: 5px 120px;
+    transition: all 0.5s;
+
+}
+.card{
+    background-color: white;
+    height: auto;
+    width: 90%;
+    padding:70px 20px 15px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: var(--shadow);
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.card img{
+    scale: 2.5;
+    padding-bottom: 10px;
+    transition: all 0.5s;
+}
+.card a{
+    text-decoration: none;
+    color: var(--text-dark);
+    background-color: var(--text-light);
+    width: 100%;
+    text-align:center;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 200;
+    padding: 5px 20px;
+
+}
+.card a:hover{
+    animation: colorchanger 2s infinite;
+}
+.takhfif{
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    background-color: var(--accent);
+    color: var(--primary);
+    padding:2px 5px;
+    font-size: 12px;
+    border-radius: 10px;
+    font-weight: 100;
+}
+.price0{
+    text-decoration: line-through;
+}
+.price{
+    opacity: 0.8;
+    font-size: 16px;
+}
+.card h3{
+    font-size: 20px;
+}
+footer{
+    margin-top: 40px;
+    background-color: var(--secendary-three);
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+    color: var(--text-light);
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+.modal{
+    position: fixed;
+    z-index: 999;
+}
+.card:hover img{
+    scale: 3;
+}
+.card:hover{
+    transform: translateY(-8px);
+}
+@keyframes colorchanger {
+    0%{
+        background-color: var(--text-light);
+    }
+    50%{
+        background-color: var(--secendary);
+        color: white;
+    }
+    100%{
+        background-color: var(--text-light);
+    }
+}
